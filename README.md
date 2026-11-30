@@ -47,8 +47,9 @@ This version uses a **60 % supermajority with a 50 % quorum** instead:
 
 The final contract is deployed on the **Ethereum Sepolia** testnet:
 
-- Contract address: `TBD`
-- Etherscan: `TBD`
+- Contract address: `0x5e691296177a3437ef0c2b57534b0FC4eA82225d`
+- Etherscan: https://sepolia.etherscan.io/address/0x5e691296177a3437ef0c2b57534b0FC4eA82225d
+- Deployed with Remix IDE (Solidity 0.8.18) from the course wallet `0x2CbCC8E70Bd75F82F2Ae277573f0a9b9c5D0A24f`
 
 ## Run locally
 
